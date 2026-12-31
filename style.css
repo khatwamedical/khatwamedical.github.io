@@ -48,6 +48,15 @@ section.cat{padding:26px 0 6px;scroll-margin-top:74px}
 .cat-head h2{font-size:21px;font-weight:800;margin:0;white-space:nowrap}
 .cat-head span{font-size:12.5px;color:var(--ink-soft);text-align:left;flex:0 1 auto}
 .subcount{font-size:12.5px;color:var(--ink-soft);margin:0 0 14px}
+.photoask{margin:26px 0 6px}
+.pa-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:14px;align-items:flex-start}
+.pa-ico{flex:0 0 42px;width:42px;height:42px;border-radius:12px;background:var(--cream-2);color:var(--orange-deep);display:flex;align-items:center;justify-content:center}
+.pa-ico svg{width:22px;height:22px}
+.pa-body{min-width:0}
+.pa-body h2{margin:2px 0 6px;font-size:17px;line-height:1.35}
+.pa-body p{margin:0 0 12px;font-size:13.5px;color:var(--ink-soft);line-height:1.6}
+.pa-body .note{margin:10px 0 0}
+.pa-body .btn{width:100%}
 .qform{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:14px}
 .qform label{display:grid;gap:7px;font-size:13.5px;font-weight:600;color:var(--ink)}
 .qform input,.qform textarea{width:100%;box-sizing:border-box;font-family:inherit;font-size:15px;
